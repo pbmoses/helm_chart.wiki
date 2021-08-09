@@ -36,8 +36,8 @@ In it's simplest form, it's that easy!
 Check ArgoCD out and start to explore version controlled application, utilizing private repo, multiple project and more here:
 https://argoproj.github.io/argo-cd/
 
-**TL;DR super shortcut**
-Build an ArgoCD application and point it here:
+**TL;DR Super Shortcut**
+Build an ArgoCD application and point it here, see if you can determine what takes place and why:
 https://github.com/pbmoses/external-secrets-app.git
 
 
