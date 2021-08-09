@@ -37,6 +37,7 @@ Check ArgoCD out and start to explore version controlled application, utilizing 
 https://argoproj.github.io/argo-cd/
 
 **TL;DR Super Shortcut**
+
 Build an ArgoCD application and point it here, see if you can determine what takes place and why:
 https://github.com/pbmoses/external-secrets-app.git
 
