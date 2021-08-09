@@ -2,7 +2,7 @@ ArgoCD, the declarative GitOps tool for continuous delivery in Kubernetes is eme
 Here I am going to display a super simple proof of concept for deploying a Helm chart from ArgoCD. This is aimed at consumers which are new to the platform and I will keep things simple.  This is not an introduction to GitOps but before we move on, lets review a few important things:
 * What is GitOps? In short, GitOps is a declarative approach, storing system state in Git. Git is your source of truth, is auditable and all changes can be made there... never logging into a machine! (sorry server huggers, another tough hit to take)
 * Wait. What is a declarative approach? We have two main methodologies to have a look at, imperative and declarative. Short and simple, if you run a command, I.E. `kubectl something`, you're approaching this imperatively. In a declarative manner, the desired state is known, stored as code and if changes are made, these can be reconciled to reflect that desired state. 
-* Why a Helm chart, why not an operator? Not today Satan, not today. 
+* Why a Helm chart, why not an Operator? Not today Satan, not today. That's not a conversation for a short tutorial such as this!
 
 With that said, we have a simple task to achieve; create an application in ArgoCD to deploy from a Helm chart. We will use the Helm chart for external secrets in an "external-secrets" namespace. 
 
