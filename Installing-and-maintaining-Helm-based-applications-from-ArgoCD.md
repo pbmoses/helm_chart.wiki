@@ -27,6 +27,9 @@ Utilizing a Helm repo with a defaults value.yml file, this will auto populate in
 With your application properly built, you will see the application in a non-sync state, unless an automatic sync policy was set on build, which I recommend against until you have appropriately tested your applications.  
 ![Built App](https://github.com/pbmoses/external-secrets-app/blob/main/built_app.png)
 
+Finally, if we successfully sync the application, we will see the installation via Helm take place.
+![Post sync](https://github.com/pbmoses/external-secrets-app/blob/main/post-sync.png?raw=true)
+
 
 
 
