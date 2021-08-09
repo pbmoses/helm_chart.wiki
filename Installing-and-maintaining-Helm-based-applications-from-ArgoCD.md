@@ -7,7 +7,11 @@ Here I am going to display a super simple proof of concept for deploying a Helm 
 With that said, we have a simple task to achieve; create an application in ArgoCD to deploy from a Helm chart. We will use the Helm chart for external secrets in an "external-secrets" namespace. 
 
 **Build your application in ArgoCD
-In the source for the ArgoCD, we will define 3 things:
+
+To create the initial application, populate the name, the project (default, unless you've created additional ArgoCD projects) and the sync policy. I generally avoid an automatic sync policy until I have thoroughly tested my setup. 
+![Initial Application Build](https://github.com/pbmoses/external-secrets-app/blob/main/app_build1.png?raw=true)
+
+For the source for the ArgoCD, we will define 3 things:
 1. The Repo URL and select Helm for the type. 
 2. The Chart itself
 3. The version
@@ -16,12 +20,11 @@ When adding the repo, if you have appropriate permission, you chart and versions
 
 ![Argo App Source](https://github.com/pbmoses/external-secrets-app/blob/main/helm_source.png)
 
-Utilizing a Helm repo with a defaults value.yml file, this will auto populate. If you would like to add custom variables, you can do so easily by manually editing the values box.  
+Utilizing a Helm repo with a defaults value.yml file, this will auto populate in the Parameter for the Argo App. If you would like to add custom variables, you can do so easily by manually editing the values box.  
 
 ![Default values](https://github.com/pbmoses/external-secrets-app/blob/main/default_values.png?raw=true)
 
-With your application properly built, you will see this listed prior to your initial sync:
-
+With your application properly built, you will see the application in a non-sync state, unless an automatic sync policy was set on build, which I recommend against until you have appropriately tested your applications.  
 ![Built App](https://github.com/pbmoses/external-secrets-app/blob/main/built_app.png)
 
 
