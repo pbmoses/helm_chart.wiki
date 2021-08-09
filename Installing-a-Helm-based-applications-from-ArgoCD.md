@@ -30,6 +30,10 @@ With your application properly built, you will see the application in a non-sync
 Finally, if we successfully sync the application, we will see the installation via Helm take place.
 ![Post sync](https://github.com/pbmoses/external-secrets-app/blob/main/post-sync.png?raw=true)
 
+In it's simplest form, it's that easy! 
+
+Check ArgoCD out and start to explore version controlled application, utilizing private repo, multiple project and more here:
+https://argoproj.github.io/argo-cd/
 
 
 
